@@ -1,0 +1,277 @@
+/* media.css: modificaciones responsive del clon Facebook
+   Breakpoints: 1024, 768, 425, 375, 320
+*/
+
+/* Desktop -> small desktop */
+@media (max-width: 1200px) {
+    .fb-main {
+        gap: 1rem;
+        max-width: 100vw;
+    }
+
+    .fb-sidebar-left,
+    .fb-sidebar-right {
+        width: 220px;
+        padding: 1rem 0.75rem;
+    }
+
+    .fb-header__search {
+        width: 240px;
+    }
+}
+
+/* 1024px - large tablets / small laptops */
+@media (max-width: 1024px) {
+    .fb-main {
+        gap: 0.8rem;
+    }
+
+    .fb-sidebar-left {
+        width: 220px;
+    }
+
+    .fb-sidebar-right {
+        width: 260px;
+    }
+
+    .fb-header__search {
+        width: 220px;
+    }
+}
+
+/* 768px - tablet portrait */
+@media (max-width: 768px) {
+    .fb-header {
+        padding: 0.75rem 1rem;
+    }
+
+    .fb-header__search {
+        width: 180px;
+    }
+    .fb-header__search input {
+        display: none;
+    }
+
+    .fb-header__logo {
+        margin-right: 8px;
+    }
+
+    .fb-header__group--nav {
+        display: flex;
+        gap: 6px;
+    }
+
+    .fb-header__group--nav button {
+        padding: 6px 10px;
+    }
+
+    .fb-main {
+        flex-direction: column;
+        gap: 0.8rem;
+        margin: 1rem 0 0 0;
+        padding: 0 1rem;
+    }
+
+    .fb-sidebar-left,
+    .fb-sidebar-right {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .fb-content {
+        min-height: 500px;
+        padding: 1.25rem;
+    }
+
+    /* make stories scrollable horizontally on tablet */
+    .fb-stories__list {
+        overflow-x: auto;
+        padding-bottom: 0.5rem;
+    }
+
+    /* Left sidebar: collapse to a single horizontal row with icons only */
+    .fb-sidebar-left {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.5rem 0.5rem;
+        overflow-x: auto;
+        width: 100%;
+        order: 0;
+    }
+
+    .fb-sidebar-left .fb-profile {
+        gap: 0.5rem;
+        padding: 0 0.25rem;
+    }
+
+    /* hide profile name and other item text labels */
+    .fb-profile__name,
+    .fb-sidebar__menu button {
+        font-size: 0;
+    }
+
+    /* keep icons visible and properly sized */
+    .fb-sidebar__item i {
+        font-size: 1.25rem;
+        width: 32px;
+        height: 32px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--fb-text);
+    }
+
+    /* make menus lay out horizontally */
+    .fb-sidebar__menu,
+    .fb-sidebar__menu.fb-sidebar__more {
+        display: flex;
+        flex-direction: row;
+        gap: 0.4rem;
+        margin: 0;
+        padding: 0 0.25rem;
+        align-items: center;
+    }
+
+    .fb-sidebar__menu li {
+        margin: 0;
+    }
+
+    .fb-sidebar__item {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        border-radius: 8px;
+        background: transparent;
+        min-width: 44px;
+    }
+
+    /* ensure 'see more' expanded items also line up horizontally when shown */
+    .fb-sidebar__more.show {
+        display: flex;
+        gap: 0.4rem;
+        align-items: center;
+    }
+}
+
+/* 425px - large mobile */
+@media (max-width: 425px) {
+    .fb-header {
+        padding: 0.5rem 0.75rem;
+    }
+
+    .fb-header__search {
+        width: 140px;
+    }
+
+    .fb-header__search input {
+        width: 100px;
+    }
+
+    .fb-header__logo {
+        width: 32px;
+        height: 32px;
+    }
+
+    /* hide sidebars to prioritize content on small screens */
+    .fb-sidebar-left,
+    .fb-sidebar-right {
+        display: none;
+    }
+
+    .fb-main {
+        margin: 0.5rem 0 0 0;
+        padding: 0 0.5rem;
+    }
+
+    .fb-content {
+        padding: 0.75rem;
+    }
+
+    .fb-post-create__actions button {
+        padding: 0.4rem 0.6rem;
+        font-size: 0.9rem;
+    }
+
+    .fb-post-create__input {
+        padding: 0.5rem 0.8rem;
+    }
+
+    /* stories smaller */
+    .fb-story {
+        width: 80px;
+        height: 120px;
+        font-size: 0.9rem;
+    }
+}
+
+/* 375px - standard mobile narrow */
+@media (max-width: 375px) {
+    .fb-header__search {
+        width: 110px;
+    }
+
+    .fb-header__search input {
+        width: 80px;
+    }
+
+    .fb-header__logo {
+        width: 28px;
+        height: 28px;
+    }
+
+    .fb-post-create__input {
+        font-size: 0.95rem;
+    }
+
+    .fb-story {
+        width: 72px;
+        height: 110px;
+    }
+}
+
+/* 320px - smallest phones */
+@media (max-width: 320px) {
+    .fb-header {
+        padding: 0.4rem 0.5rem;
+    }
+
+    .fb-header__search {
+        width: 90px;
+    }
+
+    .fb-header__search input {
+        width: 60px;
+    }
+
+    .fb-header__logo {
+        width: 24px;
+        height: 24px;
+    }
+
+    .fb-post-create__actions button {
+        font-size: 0.85rem;
+        padding: 0.35rem 0.5rem;
+    }
+
+    .fb-story {
+        width: 64px;
+        height: 96px;
+        font-size: 0.85rem;
+    }
+}
+
+/* small tweaks for touch targets */
+@media (max-width: 768px) {
+
+    .fb-header__group--actions button,
+    .fb-header__darkmode-btn,
+    .fb-header__profile-btn {
+        min-width: 36px;
+        min-height: 36px;
+    }
+}

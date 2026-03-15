@@ -1,0 +1,68 @@
+{
+  "streams": [
+    {
+      "streamer": "Abrahan",
+      "game": "Just Chatting",
+      "viewers": "147",
+      "thumbnail": "img/stream_abrahan.png",
+      "avatar": "img/abrahan.png",
+      "live": true
+    },
+    {
+      "streamer": "Call of Duty",
+      "game": "Call of Duty: Warzone",
+      "viewers": "8908",
+      "thumbnail": "img/stream_callofduty.png",
+      "avatar": "img/callofduty.png",
+      "live": true
+    },
+    {
+      "streamer": "Crystal",
+      "game": "League of Legends",
+      "viewers": "3986",
+      "thumbnail": "img/stream_crystal.png",
+      "avatar": "img/Crystal.png",
+      "live": true
+    },
+    {
+      "streamer": "DaniRep",
+      "game": "Grand Theft Auto V",
+      "viewers": "216",
+      "thumbnail": "img/stream_danirep.png",
+      "avatar": "img/danirep.png",
+      "live": true
+    },
+    {
+      "streamer": "Ibai",
+      "game": "Minecraft",
+      "viewers": "1269",
+      "thumbnail": "img/stream_ibai.png",
+      "avatar": "img/ibai.png",
+      "live": true
+    },
+    {
+      "streamer": "Nissaxter",
+      "game": "League of Legends",
+      "viewers": "3503",
+      "thumbnail": "img/stream_nissaxter.png",
+      "avatar": "img/Nissaxter.png",
+      "live": true
+    },
+    {
+      "streamer": "Pastelero",
+      "game": "League of Legends",
+      "viewers": "1958",
+      "thumbnail": "img/stream_pastelero.png",
+      "avatar": "img/pastelero.png",
+      "live": true
+    },
+    {
+      "streamer": "Vegeta777",
+      "game": "Minecraft",
+      "viewers": "3254",
+      "thumbnail": "img/stream_vegeta.png",
+      "avatar": "img/vegeta777.png",
+      "live": true
+    }
+  ]
+}

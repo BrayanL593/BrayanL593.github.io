@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Facebook Clon</title>
+	<link rel="stylesheet" href="style.css" />
+	<link rel="stylesheet" href="media.css" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
+</head>
+<body>
+	<header class="fb-header">
+		<div class="fb-header__group fb-header__group--logo-search">
+						<span class="fb-header__logo" style="width:40px;height:40px;display:flex;align-items:center;">
+							<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="#1877f2" viewBox="0 0 16 16">
+								<path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+							</svg>
+						</span>
+			<div class="fb-header__search">
+				<span class="fb-header__search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+				<input type="text" placeholder="Buscar en Facebook" aria-label="Buscar" />
+			</div>
+		</div>
+		<nav class="fb-header__group fb-header__group--nav">
+			<button class="fb-header__nav-btn active"><i class="fa-solid fa-house"></i></button>
+			<button class="fb-header__nav-btn"><i class="fa-solid fa-users"></i></button>
+			<button class="fb-header__nav-btn"><i class="fa-solid fa-tv"></i></button>
+			<button class="fb-header__nav-btn"><i class="fa-solid fa-store"></i></button>
+			<button class="fb-header__nav-btn"><i class="fa-solid fa-gamepad"></i></button>
+		</nav>
+		<div class="fb-header__group fb-header__group--actions-profile">
+			<button class="fb-header__apps-btn"><i class="fa-solid fa-th"></i></button>
+						<button class="fb-header__msg-btn" aria-label="Mensajes">
+							<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+								<path d="M5 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0m4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0m3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+								<path d="m2.165 15.803.02-.004c1.83-.363 2.948-.842 3.468-1.105A9 9 0 0 0 8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6a10.4 10.4 0 0 1-.524 2.318l-.003.011a11 11 0 0 1-.244.637c-.079.186.074.394.273.362a22 22 0 0 0 .693-.125m.8-3.108a1 1 0 0 0-.287-.801C1.618 10.83 1 9.468 1 8c0-3.192 3.004-6 7-6s7 2.808 7 6-3.004 6-7 6a8.1 8.1 0 0 1-2.356-.338c-.522.263-1.567.7-3.018 1.01.23-.47.422-1.01.574-1.61"/>
+							</svg>
+						</button>
+						<button class="fb-header__notif-btn" aria-label="Notificaciones">
+							<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+								<path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.442 4.005-4.92L8 1.918z"/>
+							</svg>
+						</button>
+			<button class="fb-header__profile-btn">
+				<img src="img/perfil.jpg" alt="Perfil" class="fb-header__profile-img" />
+			</button>
+			<button class="fb-header__darkmode-btn" id="toggleDarkHeader" title="Cambiar modo nocturno" aria-label="Modo nocturno">
+				<svg id="moonIconHeader" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M6 0a7 7 0 0 0 0 14c3.866 0 7-3.134 7-7 0-.265-.015-.527-.043-.786A6.978 6.978 0 0 1 6 0z"/></svg>
+				<svg id="sunIconHeader" style="display:none" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M8 4.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM8 1a.5.5 0 0 1 .5.5V3a.5.5 0 0 1-1 0V1.5A.5.5 0 0 1 8 1zm0 12a.5.5 0 0 1 .5.5V15a.5.5 0 0 1-1 0v-1.5a.5.5 0 0 1 .5-.5z"/></svg>
+			</button>
+		</div>
+	</header>
+
+	<main class="fb-main">
+		<aside class="fb-sidebar-left">
+			<div class="fb-profile">
+				<img src="img/perfil.jpg" alt="Perfil" class="fb-profile__img" />
+				<span class="fb-profile__name">Usuario</span>
+			</div>
+			<ul class="fb-sidebar__menu">
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-robot"></i> Meta IA</button></li>
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-brain"></i> Manus AI</button></li>
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-users"></i> Friends</button></li>
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-clock"></i> Memories</button></li>
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-bookmark"></i> Saved</button></li>
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-people-group"></i> Groups</button></li>
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-clapperboard"></i> Reels</button></li>
+				<li><button class="fb-sidebar__item fb-sidebar__see-more" id="seeMoreBtn"><i class="fa-solid fa-chevron-down"></i> See more</button></li>
+			<script>
+			document.getElementById('seeMoreBtn').onclick = function() {
+				document.querySelector('.fb-sidebar__more').classList.toggle('show');
+			};
+			</script>
+			</ul>
+			<ul class="fb-sidebar__menu fb-sidebar__more">
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-bullhorn"></i> Ads Manager</button></li>
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-gift"></i> Birthdays</button></li>
+				<li><button class="fb-sidebar__item"><i class="fa-solid fa-comments"></i> Chat with AIs</button></li>
+			</ul>
+		</aside>
+
+		<section class="fb-content">
+			<div class="fb-feed">
+			<div class="fb-feed">
+				<!-- Publicar -->
+				<div class="fb-post-create">
+					<div class="fb-post-create__top">
+						<img src="img/perfil.jpg" alt="Perfil" class="fb-profile__img" />
+						<input type="text" class="fb-post-create__input" placeholder="¿Qué estás pensando?" />
+					</div>
+					<div class="fb-post-create__actions">
+						<button><i class="fa-solid fa-video"></i> Live</button>
+						<button><i class="fa-solid fa-image"></i> Fotos</button>
+						<button><i class="fa-solid fa-face-smile"></i> Emogis</button>
+					</div>
+				</div>
+
+				<!-- Historias -->
+				<div class="fb-stories">
+					<h3>Historias</h3>
+					<div class="fb-stories__list">
+						<div class="fb-story" data-bg="img/champions_1.png" data-avatar="img/champions.png" data-user="Champions" role="button" tabindex="0" aria-label="Historia Champions">
+							<img src="img/champions.png" alt="Champions" class="fb-story__avatar" />
+							<span class="fb-story__user">Champions</span>
+						</div>
+						<div class="fb-story" data-bg="img/LoveSupp_2.png" data-avatar="img/LoveSupp.png" data-user="LoveSupp" role="button" tabindex="0" aria-label="Historia LoveSupp">
+							<img src="img/LoveSupp.png" alt="LoveSupp" class="fb-story__avatar" />
+							<span class="fb-story__user">LoveSupp</span>
+						</div>
+						<div class="fb-story fb-story--more">+</div>
+					</div>
+				</div>
+
+				<!-- Publicaciones embebidas -->
+				<div class="fb-embeds">
+					<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0vJvb3xxoaPAz7LAc5p4Tm6a7gZREA7m9tmbktKHaNTvG7PxQ5txZmXqPDqjMWpFMl%26id%3D61569382689084&show_text=true&width=500" width="500" height="717" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+					<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FLaFokaES%2Fposts%2Fpfbid092CmGdiaGdveboipjhKznnEUGsMtEWVTaFQuNcFgMERjLdUt8G2ovJENK4GwCQgYl&show_text=true&width=500" width="500" height="498" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+					<iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F895046023352072%2F&show_text=true&width=267&t=0" width="267" height="591" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+					<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FAntonyviewss%2Fposts%2Fpfbid02GxQxwTGgzLJAR2FGK7kjxswCRTdBPe98x1pWeoJ2vZUeAEwQAK4Ar7fUSNLHp9Gnl&show_text=true&width=500" width="500" height="590" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+					<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fdiegoveloper%2Fposts%2Fpfbid02Hk4exAkV3hoKyb3pcyndNQo2q1eu1codPyFLiECthNXxm7axcYPppVuVi3GrFsK8l&show_text=true&width=500" width="500" height="498" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+					<iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F975617332206673%2F&show_text=true&width=267&t=0" width="267" height="591" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+				</div>
+			</div>
+		</section>
+
+		<aside class="fb-sidebar-right">
+			<div class="fb-ads">
+				<h3>Publicidad</h3>
+				<div class="fb-ad-item">
+					<img src="img/publicidad1.png" alt="Publicidad 1" style="width: 100%; height: auto; border-radius: 6px;" />
+				</div>
+				<div class="fb-ad-item">
+					<img src="img/publicidad2.png" alt="Publicidad 2" style="width: 100%; height: auto; border-radius: 6px;" />
+				</div>
+			</div>
+			<div class="fb-friends-online">
+				<h3>Amigos conectados</h3>
+				<ul>
+					<li><img src="img/friend1.png" alt="Amigo 1" /> Amigo 1</li>
+					<li><img src="img/friend2.png" alt="Amigo 2" /> Amigo 2</li>
+				</ul>
+			</div>
+		</aside>
+	</main>
+
+	<footer class="fb-footer">
+		<p>&copy; 2026 Facebook Clon. Todos los derechos reservados.</p>
+	</footer>
+
+	<!-- Story modal -->
+	<div id="fbStoryModal" class="fb-story-modal" aria-hidden="true">
+		<div class="fb-story-modal__overlay"></div>
+		<div class="fb-story-modal__content" role="dialog" aria-modal="true">
+			<button class="fb-story-modal__close" id="storyModalClose" aria-label="Cerrar">×</button>
+			<button class="fb-story-modal__nav fb-story-modal__prev" id="storyModalPrev" aria-label="Anterior">‹</button>
+			<button class="fb-story-modal__nav fb-story-modal__next" id="storyModalNext" aria-label="Siguiente">›</button>
+			<div class="fb-story-modal__media" id="storyModalMedia"></div>
+			<div class="fb-story-modal__meta">
+				<img id="storyModalAvatar" src="" alt="" class="fb-story-modal__avatar" />
+				<div class="fb-story-modal__user" id="storyModalUser"></div>
+			</div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>

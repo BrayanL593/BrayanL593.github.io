@@ -1,0 +1,53 @@
+{
+    "nombre": "Bryan Lumbi",
+    "carrera": "Tecnologías de la Información",
+    "historia": "Soy una persona apasionada por el desarrollo web y la programación. Me gusta aprender constantemente nuevas tecnologías y mejorar mis habilidades para crear soluciones útiles y eficientes. Disfruto transformar ideas en proyectos reales, combinando lógica, creatividad y tecnología para construir aplicaciones que puedan ayudar a las personas. Mi objetivo es seguir creciendo como desarrollador, enfrentando nuevos desafíos y contribuyendo a proyectos innovadores que tengan un impacto positivo en la sociedad.",
+    "logros": [
+        { "titulo": "Primer puesto en hackathon", "fecha": "2022", "icon": "fa-trophy" },
+        { "titulo": "Publicación en revista técnica", "fecha": "2023", "icon": "fa-newspaper" },
+        { "titulo": "Proyecto comunitario destacado", "fecha": "2024", "icon": "fa-hands-helping" }
+    ],
+    "certificados": [
+        { "titulo": "Certificación JavaScript Avanzado", "fecha": "2021", "icon": "fa-certificate" },
+        { "titulo": "Diploma de diseño UX", "fecha": "2023", "icon": "fa-certificate" }
+    ],
+    "herramientas": [
+        { "nombre": "HTML", "icon": "fa-html5" },
+        { "nombre": "CSS", "icon": "fa-css3-alt" },
+        { "nombre": "JavaScript", "icon": "fa-js-square" },
+        { "nombre": "React", "icon": "fa-react" },
+        { "nombre": "Java", "icon": "fa-java" },
+        { "nombre": "Python", "icon": "fa-python" }
+    ]
+    ,
+    "proyectos": [
+        {
+            "titulo": "Tuenti",
+            "descripcion": "Proyecto clon de Tuenti.",
+            "fecha": "2025",
+            "icon": "fa-project-diagram",
+            "link": "proyectos/tuenti/index.html"
+        },
+        {
+            "titulo": "Clon de Facebook",
+            "descripcion": "Proyecto clon de Facebook.",
+            "fecha": "2025",
+            "icon": "fa-facebook",
+            "link": "proyectos/facebook/index.html"
+        },
+        {
+            "titulo": "Clon de YouTube",
+            "descripcion": "Proyecto clon de YouTube.",
+            "fecha": "2025",
+            "icon": "fa-youtube",
+            "link": "proyectos/youtube/index.html"
+        },
+        {
+            "titulo": "Clon de Twitch",
+            "descripcion": "Proyecto clon de Twitch.",
+            "fecha": "2025",
+            "icon": "fa-twitch",
+            "link": "proyectos/twitch/index.html"
+        }
+    ]
+}

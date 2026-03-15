@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitch Clone</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Barra superior -->
+        <header id="topbar">
+            <div class="topbar-content">
+                <div class="logo">
+                    <img src="img/logo.png" alt="Twitch Logo" class="logo-img">
+                </div>
+                <nav class="nav-menu">
+                    <a href="#" class="nav-link">Inicio</a>
+                    <a href="#" class="nav-link">Explorar</a>
+                    <a href="#" class="nav-link">Siguiendo</a>
+                    <a href="#" class="nav-link">Buscar</a>
+                </nav>
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar" class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <div class="actions">
+                    <button class="btn-login">Iniciar sesión</button>
+                    <button class="btn-signup">Registrarse</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Contenedor principal -->
+        <div id="layout">
+            <!-- Barra lateral -->
+            <aside id="sidebar">
+                <div class="sidebar-header">
+                    <h3>Canales recomendados</h3>
+                </div>
+                <ul id="channel-list" class="channel-list">
+                    <!-- Se generará dinámicamente -->
+                </ul>
+            </aside>
+
+            <!-- Contenido principal -->
+            <main id="main">
+                <!-- Stream destacado -->
+                <section id="featured-stream" class="featured-stream">
+                    <div class="featured-content">
+                        <div class="featured-info">
+                            <h2>Stream Destacado</h2>
+                            <p>¡Únete a la acción en vivo!</p>
+                        </div>
+                        <div class="featured-player">
+                            <div class="carousel-container">
+                                <div class="carousel">
+                                    <video src="videos/video1.mp4" class="featured-video" autoplay loop></video>
+                                    <video src="videos/video2.mp4" class="featured-video" loop></video>
+                                    <video src="videos/video3.mp4" class="featured-video" loop></video>
+                                    <video src="videos/video4.mp4" class="featured-video" loop></video>
+                                    <video src="videos/video5.mp4" class="featured-video" loop></video>
+                                </div>
+                            </div>
+                            <button id="mute-btn" class="mute-btn">🔊</button>
+                            <button id="play-pause-btn" class="play-pause-btn">⏸️</button>
+                            <button id="prev-btn" class="nav-btn prev-btn">◀</button>
+                            <button id="next-btn" class="nav-btn next-btn">▶</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Grid de streams en vivo -->
+                <section id="live-streams" class="live-streams">
+                    <h3>Streams en vivo</h3>
+                    <div id="streams-grid" class="streams-grid">
+                        <!-- Se generará dinámicamente -->
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+/* Tuenti — estilos para diseño móvil (desarrollado sólo para 375px y 320px) */
+:root{
+	--bg: #F9FAFB;
+	--app-bg: #FFFFFF;
+	--text: #1F2937;
+	--muted: #6B7280;
+	--accent: #ff0163;
+	--brand-red: #ff0163;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:var(--text); display:flex; align-items:center; justify-content:center}
+
+/* Main que ocupa toda la ventana; dentro se centra la .app */
+.fullpage{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px}
+
+.app{width:375px;height:100vh;background:var(--app-bg);border-radius:16px;box-shadow:0 12px 30px rgba(10,10,20,0.08);display:flex;flex-direction:column;overflow:hidden;position:relative}
+
+/* Si la pantalla es muy estrecha, usar la otra versión (320px) */
+@media (max-width: 320px){
+	.app{width:320px}
+}
+
+/* Secciones internas */
+.app-header{
+	padding:14px 16px;
+	/* degradado solicitado para todo el section del header */
+	background: linear-gradient(90deg, #f70059 0%, #ff0163 100%);
+	display:flex;
+	flex-direction:column;
+	gap:6px;
+}
+
+/* make the main screen area scrollable (header and bottom nav stay fixed) */
+.screen{flex:1;overflow:auto;padding-bottom:92px}
+
+/* contenedor principal: dos hermanos (titulo y notificaciones) */
+.cont-header{display:flex;justify-content:space-between;align-items:flex-start;width:100%}
+
+.cont-header .title h1{font-size:1.15rem;color:#ffffff;margin:0;font-weight:700}
+
+/* título y subtítulo en columna */
+.cont-header .title{display:flex;flex-direction:column}
+
+.cont-header .subtitle{color:rgba(255,255,255,0.95);font-size:0.85rem;opacity:0.95;margin-top:2px}
+
+/* ícono de notificación situado al extremo derecho de la cabecera */
+.cont-header .notification{display:flex;align-items:center;gap:4px;margin-top:20px}
+
+.cont-header .notification .badge{background:rgba(255,255,255,0.18);color:#fff;padding:4px 8px;border-radius:999px;font-weight:700;font-size:0.75rem}
+
+.cont-header .notification i{color:#fff;font-size:1rem}
+
+/* antiguas reglas num-icon conservadas por si se necesita */
+.cont-header .num-icon{display:flex;align-items:center;justify-content:center}
+
+.cont-header .num-icon .badge{background:rgba(255,255,255,0.18);color:#fff;padding:6px 10px;border-radius:12px;font-weight:700;font-size:0.9rem}
+
+.app-header .subtitle{color:rgba(255,255,255,0.95);font-size:0.85rem;opacity:0.95;margin-left:2px}
+
+.app-anuncios{padding:10px 14px;border-bottom:1px solid rgba(15,23,42,0.03);overflow:visible}
+.app-anuncios .anuncio{background:linear-gradient(90deg, rgba(107,90,224,0.1), rgba(79,70,200,0.06));padding:10px;border-radius:10px;text-align:center;color:var(--accent);font-weight:600}
+
+/* saldo / compra container */
+.balance-container{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;margin-top:12px;}
+.balance-info{display:flex;flex-direction:column}
+.balance-label{font-size:0.85rem;color:var(--muted)}
+.balance-amount{font-size:1.25rem;font-weight:700;color:var(--text)}
+.btn-buy{background:#000;color:#fff;padding:8px 12px;border:none;border-radius:8px;font-size:0.85rem;cursor:pointer}
+
+/* combo section */
+.combo-section{padding:10px 14px}
+.combo-header{display:flex;font-size:0.75rem;color:var(--muted)}
+.combo-content{display:flex;align-items:center;gap:6px;margin-top:4px}
+.combo-content .label{font-size:0.85rem;color:var(--text)}
+.combo-icons img{height:24px;width:auto}
+
+/* dashboard carousel similar to anuncios but smaller */
+/* dashboard carousel slightly larger for better fill */
+.dashboard-carousel{width:100%;display:flex;justify-content:center;align-items:center;overflow:hidden;position:relative;margin-top:12px}
+.dash-track{display:flex;gap:14px;align-items:center;transition:transform .45s ease}
+.dashboard-item{flex:0 0 70%;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:10px;overflow:hidden;transition:transform .45s ease,opacity .45s ease;opacity:.6;cursor:pointer}
+.dashboard-item.active{transform:scale(1);opacity:1;}
+.dashboard-item.prev,.dashboard-item.next{transform:scale(.88);opacity:.6;filter:brightness(.95)}
+
+/* ring graphic */
+.ring{width:100px;height:100px;border-radius:50%;background:conic-gradient(var(--accent) 120deg, rgba(0,0,0,0.1) 0);display:flex;align-items:center;justify-content:center;position:relative}
+.ring-text{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:0.75rem;color:var(--text)}
+.ring-text .title{font-weight:700;margin-bottom:2px}
+.ring-text .value{font-size:1rem;font-weight:800}
+.ring-text .unit{font-size:0.65rem;color:var(--muted)}
+
+/* dashboard dots */
+.dashboard-dots{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.dashboard-dot{width:8px;height:8px;border-radius:50%;background:#ccc;cursor:pointer}
+.dashboard-dot.active{background:var(--accent)}
+
+/* reuse btn styling for dash buttons */
+.dash-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.6);border:none;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
+.dash-btn:hover{background:rgba(255,255,255,0.8)}
+.dash-btn.prev{left:4px}
+.dash-btn.next{right:4px}
+.dash-btn i{color:var(--text);font-size:0.85rem}
+
+/* Carousel */
+.carousel{width:100%;display:flex;justify-content:center;align-items:center;overflow:hidden;position:relative}
+.carousel-track{display:flex;gap:10px;align-items:center;transition:transform .45s ease}
+.carousel-item{flex:0 0 68%;display:flex;align-items:center;justify-content:center;border-radius:10px;overflow:hidden;transition:transform .45s ease,opacity .45s ease,filter .45s ease;opacity:.6;cursor:pointer}
+.carousel-item img{width:100%;height:auto;display:block}
+.carousel-item.prev,.carousel-item.next{transform:scale(.88);opacity:.6;filter:brightness(.95)}
+.carousel-item.active{transform:scale(1);opacity:1;box-shadow:0 10px 24px rgba(15,23,42,0.12)}
+.carousel-item a{display:block;width:100%;height:100%}
+
+/* navigation buttons for carousel */
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.6);border:none;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}
+.carousel-btn:hover{background:rgba(255,255,255,0.8)}
+.carousel-btn.prev{left:8px}
+.carousel-btn.next{right:8px}
+.carousel-btn i{color:var(--text);font-size:1rem}
+
+/* make sure app-anuncios allows overflow so neighbors are visible */
+.app-anuncios{overflow:visible;padding-bottom:22px}
+
+.app-carta{flex:1;display:flex;align-items:center;justify-content:center;padding:18px}
+.app-carta .card{width:100%;background:linear-gradient(180deg,#fff,#f7f7fb);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(12,14,20,0.04)}
+.app-carta .card h2{margin:0 0 8px 0;font-size:1rem}
+.app-carta .card p{margin:0;color:var(--muted);font-size:0.95rem}
+
+.app-servicios{padding:12px 14px;border-top:1px solid rgba(15,23,42,0.03);display:block}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.service-item{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px;background:rgba(99,102,241,0.06);border-radius:10px;border:none;text-align:center;font-size:0.85rem;color:var(--text)}
+.service-item i{font-size:1.1rem;margin-bottom:6px;color:var(--accent)}
+
+.app-menu{position:absolute;left:0;right:0;bottom:0;height:72px;background:linear-gradient(180deg,#ffffff,#f3f4f6);display:flex;border-top:1px solid rgba(15,23,42,0.06);align-items:center;justify-content:space-around;padding:10px 12px;box-shadow:0 -8px 20px rgba(15,23,42,0.04)}
+.menu-item{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--muted);font-size:0.78rem;padding:4px 6px;border-radius:8px;transition:transform .18s ease,color .18s ease,background .18s ease}
+.menu-item i{font-size:1.15rem;color:var(--muted);transition:color .18s ease,transform .18s ease}
+.menu-icon{width:20px;height:auto;margin-bottom:4px;display:block}
+.menu-item span{display:block;margin-top:4px}
+.menu-item:hover{color:var(--brand-red);transform:translateY(-3px)}
+.menu-item:hover i{color:var(--brand-red)}
+.menu-item.active{color:var(--brand-red);background:linear-gradient(90deg, rgba(255,1,99,0.08), rgba(255,1,99,0.03));padding:6px 8px}
+.menu-item.active i{color:var(--brand-red)}
+
+/* special styling for middle button (Tuenti) */
+.menu-item:nth-child(3){
+	border-radius:16px;
+	transform:translateY(-6px);
+	box-shadow:0 6px 16px rgba(255,1,99,0.4);
+	z-index:2;
+	background:linear-gradient(135deg, rgba(255,1,99,0.1), rgba(255,1,99,0.05));
+}
+
+/* Helpers */
+.hidden{display:none}
+
+/* Nota: el proyecto se desarrolla centrándose en 375px (por defecto) y 320px (media query). */
+
+@media (max-width: 420px){
+	body{padding:8px}
+}
+/* Plan card y métricas (progresos) */
+.plan-card{display:flex;flex-direction:column;gap:10px;padding:12px;background:linear-gradient(180deg,#fff,#fbfbff);border-radius:10px;box-shadow:0 6px 18px rgba(12,14,20,0.04)}
+.plan-top{display:flex;justify-content:space-between;align-items:center}
+.plan-balance{font-size:1.4rem;font-weight:800;color:var(--text)}
+.plan-price{font-size:1rem;color:var(--muted)}
+.metrics{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.metric{display:flex;align-items:center;gap:8px;font-size:0.85rem;color:var(--muted)}
+.metric .label{flex:1}
+.metric .value{min-width:56px;text-align:right;color:var(--text);font-weight:700}
+.metric .bar{flex:2;height:8px;background:rgba(15,23,42,0.06);border-radius:99px;overflow:hidden;position:relative}
+.metric .bar .fill{height:100%;width:60%;background:linear-gradient(90deg,var(--accent),#ff6b9b);border-radius:99px;transition:width .8s cubic-bezier(.2,.9,.2,1)}
+.metric .pct{min-width:36px;text-align:right;font-size:0.75rem;color:var(--muted);margin-left:8px}
+
+.service-item{padding:10px;background:transparent;border:1px solid rgba(99,102,241,0.08);border-radius:12px}
+
+.app-carta{padding-bottom:84px}
+.app-menu{height:70px;padding-bottom:6px;padding-top:6px}
+
+@media (max-width: 320px){
+	.plan-balance{font-size:1.05rem}
+	.carousel-item{flex:0 0 76%}
+}

@@ -1,0 +1,46 @@
+{
+  "header": {
+    "title": "Tuenti",
+    "subtitle": "0999999999",
+    "notifications": 5,
+    "number": "01",
+    "icon": "fa-hashtag"
+  },
+  "anuncios": [
+    { "img": "img/anuncio.png", "alt": "Anuncio 1", "link": "#paquetes" },
+    { "img": "img/anuncio.png", "alt": "Anuncio 2", "link": "#paquetes" },
+    { "img": "img/anuncio.png", "alt": "Anuncio 3", "link": "#paquetes" }
+  ],
+  "carta": {
+    "title": "Bienvenido a Tuenti",
+    "body": "Esta es la carta principal del proyecto. Aquí se mostrará contenido relevante como resumen o tarjeta de bienvenida."
+  },
+  "plan": {
+    "saldo": 12.5,
+    "currency": "$",
+    "name": "Plan Plus",
+    "price": 9.99,
+    "validity": "30 días",
+    "description": "Incluye datos, minutos y SMS.",
+    "metrics": {
+      "data": { "total": 5, "used": 2.5, "unit": "GB" },
+      "minutes": { "total": 100, "used": 20, "unit": "min" },
+      "sms": { "total": 200, "used": 50, "unit": "sms" }
+    }
+  },
+  "servicios": [
+    { "icon": "fa-comments", "label": "Mensajes" },
+    { "icon": "fa-user-friends", "label": "Amigos" },
+    { "icon": "fa-cog", "label": "Ajustes" },
+    { "icon": "fa-wallet", "label": "Recargas" },
+    { "icon": "fa-shopping-bag", "label": "Tienda" },
+    { "icon": "fa-headset", "label": "Soporte" }
+  ],
+  "menu": [
+    { "icon": "fa-home", "label": "Cuenta", "href": "#cuenta" },
+    { "icon": "fa-user", "label": "Perfil", "href": "#perfil" },
+    { "label": "Tuenti", "img": "img/ico_tuenti.png", "href": "#tuenti" },
+    { "icon": "fa-bolt", "label": "Servicios", "href": "#servicios" },
+    { "icon": "fa-circle-exclamation", "label": "Ayuda", "href": "#ayuda" }
+  ]
+}

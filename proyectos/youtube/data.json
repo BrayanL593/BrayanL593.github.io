@@ -1,0 +1,86 @@
+{
+    "videos": [
+        {
+            "titulo": "Hear Me Now",
+            "canal": "Alok",
+            "visualizaciones": "150M visualizaciones",
+            "tiempo": "8 años",
+            "duracion": "3:13",
+            "imagen": "canal/alok/portada-1.png",
+            "logo": "canal/alok/logo.png"
+        },
+        {
+            "titulo": "Clouds",
+            "canal": "BUNT. Music",
+            "visualizaciones": "14M visualizaciones",
+            "tiempo": "2 años",
+            "duracion": "2:38",
+            "imagen": "canal/bunt/portada-1.png",
+            "logo": "canal/bunt/logo.png"
+        },
+        {
+            "titulo": "T6, E5: Versh Wars: Batalla Infernal",
+            "canal": "Vete a la Versh",
+            "visualizaciones": "1.4M visualizaciones",
+            "tiempo": "1 semana",
+            "duracion": "12:48",
+            "imagen": "canal/vete a la versh/portada-1.png",
+            "logo": "canal/vete a la versh/logo.png"
+        },
+        {
+            "titulo": "Portfolios Web de la Comunidad: FeedBack y Tips para mejorar",
+            "canal": "Midudev",
+            "visualizaciones": "1.2M visualizaciones",
+            "tiempo": "4 horas",
+            "duracion": "15:32",
+            "imagen": "canal/midudev/portada-1.png",
+            "logo": "canal/midudev/logo.png"
+        },
+        {
+            "titulo": "Cómo leer transforma el cerebro",
+            "canal": "BBC News Mundo",
+            "visualizaciones": "3M visualizaciones",
+            "tiempo": "7 meses",
+            "duracion": "10:42",
+            "imagen": "canal/bbc/portada-1.png",
+            "logo": "canal/bbc/logo.png"
+        },
+        {
+            "titulo": "505",
+            "canal": "Arctic Monkeys",
+            "visualizaciones": "757M visualizaciones",
+            "tiempo": "11 años",
+            "duracion": "4:13",
+            "imagen": "canal/arctic monkey/portada-1.png",
+            "logo": "canal/arctic monkey/logo.png"
+        }
+    ],
+    "shorts": [
+        {
+            "titulo": "Dato curioso #1",
+            "duracion": "0:45",
+            "video": "canal/midudev/short-1.mp4"
+        },
+        {
+            "titulo": "Moment viral",
+            "duracion": "0:30",
+            "video": "canal/poker/short-1.mp4"
+        },
+        {
+            "titulo": "Tutorial rápido",
+            "duracion": "0:52"
+        },
+        {
+            "titulo": "Chiste del día",
+            "duracion": "0:38"
+        },
+        {
+            "titulo": "Truco increíble",
+            "duracion": "0:41"
+        },
+        {
+            "titulo": "Reflexión corta",
+            "duracion": "0:55"
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+  "usuario": {
+    "nombre": "Jhordy Nombre Apellido",
+    "foto": "img/profile.jpg",
+    "estado": "Conectado",
+    "perfil": "Estudiante de Ingeniería de Sistemas - Universidad XYZ"
+  },
+  "amigos": [
+    { "nombre": "Amigo 1", "foto": "img/friend1.png", "estado": "Conectado" },
+    { "nombre": "Amigo 2", "foto": "img/friend2.png", "estado": "Conectado" },
+    { "nombre": "Amigo 3", "foto": "img/friend3.png", "estado": "Desconectado" }
+  ],
+  "publicaciones": [
+    {
+      "usuario": "Jhordy Nombre Apellido",
+      "foto": "img/profile.jpg",
+      "fecha": "2026-03-02",
+      "contenido": "¡Bienvenido a mi clon de Facebook! Pronto verás publicaciones aquí.",
+      "likes": 5,
+      "comentarios": []
+    }
+  ],
+  "publicidad": [
+    { "titulo": "Anuncio 1", "descripcion": "Publicidad de ejemplo 1." },
+    { "titulo": "Anuncio 2", "descripcion": "Publicidad de ejemplo 2." }
+  ]
+}

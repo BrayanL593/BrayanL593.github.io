@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <!-- Contenedor 1: Logo y búsqueda -->
+        <div class="header-container-1">
+            <button class="hamburger-btn" id="hamburgerBtn">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <div class="logo">
+                <span class="logo-icon">▶</span>
+                <span class="logo-text">YouTube</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar">
+                <button class="search-btn">🔍</button>
+            </div>
+        </div>
+
+        <!-- Contenedor 2: Opciones de búsqueda avanzada -->
+        <div class="header-container-2">
+            <button class="filter-btn">Filtros</button>
+            <button class="sort-btn">Ordenar</button>
+        </div>
+
+        <!-- Contenedor 3: Usuario y opciones -->
+        <div class="header-container-3">
+            <button class="icon-btn">🔔</button>
+            <button class="icon-btn">💬</button>
+            <button class="icon-btn">👤</button>
+        </div>
+    </header>
+
+    <!-- OVERLAY PARA MOBILE -->
+    <div class="sidebar-overlay"></div>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="main-container">
+        <!-- SIDEBAR (Barra lateral izquierda) -->
+        <aside class="sidebar">
+            <!-- Sección 1: INICIO Y SHORTS -->
+            <div class="sidebar-section">
+                <div class="sidebar-item">
+                    <span class="icon">🏠</span>
+                    <span class="label">Inicio</span>
+                </div>
+                <div class="sidebar-item">
+                    <img src="img/short.png" class="icon-img" alt="Shorts">
+                    <span class="label">Shorts</span>
+                </div>
+            </div>
+
+            <!-- Sección 2: SUSCRIPCIONES -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">Suscripciones</div>
+                <div class="sidebar-item">
+                    <img src="canal/alok/logo.png" class="icon-img" alt="Alok">
+                    <span class="label">Alok</span>
+                </div>
+                <div class="sidebar-item">
+                    <img src="canal/bbc/logo.png" class="icon-img" alt="BBC">
+                    <span class="label">BBC Mundo</span>
+                </div>
+                <div class="sidebar-item">
+                    <img src="canal/arctic monkey/logo.png" class="icon-img" alt="Arctic Monkeys">
+                    <span class="label">Arctic Monkeys</span>
+                </div>
+                <div class="sidebar-item">
+                    <img src="canal/vete a la versh/logo.png" class="icon-img" alt="Vete a la Versh">
+                    <span class="label">Vete a la Versh</span>
+                </div>
+                <div class="sidebar-item">
+                    <img src="canal/midudev/logo.png" class="icon-img" alt="Midudev">
+                    <span class="label">Midudev</span>
+                </div>
+            </div>
+
+            <!-- Sección 3: TÚ -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">Tú</div>
+                <div class="sidebar-item">
+                    <span class="icon">⏱️</span>
+                    <span class="label">Historial</span>
+                </div>
+                <div class="sidebar-item">
+                    <span class="icon">📋</span>
+                    <span class="label">Lista de reproducción</span>
+                </div>
+                <div class="sidebar-item">
+                    <span class="icon">⏰</span>
+                    <span class="label">Ver más tarde</span>
+                </div>
+                <div class="sidebar-item">
+                    <span class="icon">👍</span>
+                    <span class="label">Vídeos que me gustan</span>
+                </div>
+                <div class="sidebar-item">
+                    <span class="icon">📹</span>
+                    <span class="label">Mis videos</span>
+                </div>
+            </div>
+
+            <!-- Sección 4: EXPLORAR -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">Explorar</div>
+                <div class="sidebar-item">
+                    <span class="icon">🎵</span>
+                    <span class="label">Música</span>
+                </div>
+                <div class="sidebar-item">
+                    <span class="icon">🎮</span>
+                    <span class="label">Videojuegos</span>
+                </div>
+                <div class="sidebar-item">
+                    <span class="icon">🏆</span>
+                    <span class="label">Deportes</span>
+                </div>
+            </div>
+
+            <!-- Sección 5: MÁS DE YOUTUBE -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">Más de YouTube</div>
+                <div class="sidebar-item">
+                    <span class="icon">⭐</span>
+                    <span class="label">YouTube Premium</span>
+                </div>
+                <div class="sidebar-item">
+                    <span class="icon">📺</span>
+                    <span class="label">YouTube Studio</span>
+                </div>
+            </div>
+
+            <!-- Sección 6: CONFIGURACIÓN -->
+            <div class="sidebar-section">
+                <div class="sidebar-item">
+                    <span class="icon">⚙️</span>
+                    <span class="label">Configuración</span>
+                </div>
+                <div class="sidebar-item">
+                    <span class="icon">🚩</span>
+                    <span class="label">Historial de denuncias</span>
+                </div>
+            </div>
+
+            <!-- Sección 7: TÉRMINOS -->
+            <div class="sidebar-section">
+                <div class="sidebar-item">
+                    <span class="label terms">Términos y condiciones estándar</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL (HOME) -->
+        <main class="home-content">
+            <!-- Sección 1: VIDEOS -->
+            <section class="content-section videos-section-1">
+                <h2>Videos Recomendados</h2>
+                <div class="videos-grid" id="videos-1">
+                    <!-- Los videos se cargarán dinámicamente aquí -->
+                </div>
+            </section>
+
+            <!-- Sección 2: SHORTS -->
+            <section class="content-section shorts-section-1">
+                <h2>YouTube Shorts</h2>
+                <div class="shorts-grid" id="shorts-1">
+                    <!-- Los shorts se cargarán dinámicamente aquí -->
+                </div>
+            </section>
+
+            <!-- Sección 3: VIDEOS -->
+            <section class="content-section videos-section-2">
+                <h2>Más Videos</h2>
+                <div class="videos-grid" id="videos-2">
+                    <!-- Los videos se cargarán dinámicamente aquí -->
+                </div>
+            </section>
+
+            <!-- Sección 4: SHORTS -->
+            <section class="content-section shorts-section-2">
+                <h2>Shorts Populares</h2>
+                <div class="shorts-grid" id="shorts-2">
+                    <!-- Los shorts se cargarán dinámicamente aquí -->
+                </div>
+            </section>
+
+            <!-- Sección 5: VIDEOS -->
+            <section class="content-section videos-section-3">
+                <h2>Videos Tendencia</h2>
+                <div class="videos-grid" id="videos-3">
+                    <!-- Los videos se cargarán dinámicamente aquí -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- MODAL PARA SHORTS -->
+    <div id="shortModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <video id="modalVideo" class="modal-video" controls autoplay muted loop>
+                <source src="" type="video/mp4">
+                Tu navegador no soporta el elemento de video.
+            </video>
+            <div class="modal-title" id="modalTitle"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
